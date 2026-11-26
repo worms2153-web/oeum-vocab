@@ -1,0 +1,215 @@
+individual|명·형|개인; 개인의
+environment|명|환경
+research|명·동|연구; 연구하다
+evidence|명|증거
+society|명|사회
+social|형|사회의
+behavior|명|행동
+experience|명·동|경험; 경험하다
+species|명|종(생물)
+information|명|정보
+technology|명|기술
+culture|명|문화
+cultural|형|문화의
+human|명·형|인간; 인간의
+nature|명|자연; 본성
+natural|형|자연의; 당연한
+natural resource|명|천연자원
+value|명·동|가치; 소중히 여기다
+process|명|과정
+system|명|체계, 시스템
+develop|동|발달시키다; 개발하다
+create|동|만들어 내다
+increase|동·명|증가하다; 증가
+reduce|동|줄이다
+provide|동|제공하다
+require|동|요구하다
+suggest|동|제안하다; 시사하다
+indicate|동|나타내다
+involve|동|포함하다; 관련시키다
+affect|동|영향을 미치다
+influence|명·동|영향; 영향을 주다
+impact|명|영향, 충격
+effect|명|효과; 결과
+cause|명·동|원인; 일으키다
+result|명·동|결과; (결과로) 생기다
+factor|명|요인
+reason|명|이유; 이성
+purpose|명|목적
+goal|명|목표
+ability|명|능력
+skill|명|기술
+knowledge|명|지식
+memory|명|기억
+attention|명|주의, 관심
+perception|명|인식
+emotion|명|감정
+emotional|형|감정의
+mental|형|정신의
+physical|형|신체의; 물리적인
+brain|명|뇌
+response|명|반응
+respond|동|반응하다
+interact|동|상호 작용하다
+communication|명|의사소통
+language|명|언어
+expression|명|표현
+express|동|표현하다
+idea|명|생각
+concept|명|개념
+theory|명|이론
+belief|명|믿음
+view|명·동|관점; 보다
+perspective|명|관점
+approach|명·동|접근법; 다가가다
+method|명|방법
+strategy|명|전략
+solution|명|해결책
+problem|명|문제
+issue|명|쟁점, 문제
+situation|명|상황
+condition|명|조건; 상태
+context|명|맥락
+environmental|형|환경의
+economic|형|경제의
+political|형|정치의
+scientific|형|과학적인
+scientist|명|과학자
+experiment|명·동|실험; 실험하다
+data|명|자료
+analysis|명|분석
+observe|동|관찰하다
+recognize|동|인식하다; 알아보다
+consider|동|고려하다
+determine|동|결정하다; 알아내다
+identify|동|확인하다; 동일시하다
+achieve|동|성취하다
+improve|동|향상시키다
+maintain|동|유지하다
+focus|명·동|초점; 집중하다
+depend|동|의존하다
+rely|동|의지하다
+tend|동|~하는 경향이 있다
+likely|형|~할 것 같은
+particular|형|특정한
+specific|형|구체적인
+general|형|일반적인
+common|형|흔한; 공통의
+similar|형|비슷한
+various|형|다양한
+diverse|형|다양한
+complex|형|복잡한
+simple|형|단순한
+significant|형|중요한; 상당한
+essential|형|필수적인
+necessary|형|필요한
+potential|명·형|잠재력; 잠재적인
+positive|형|긍정적인
+negative|형|부정적인
+active|형|활동적인; 적극적인
+passive|형|수동적인
+creative|형|창의적인
+creativity|명|창의성
+original|형|원래의; 독창적인
+unique|형|독특한
+modern|형|현대의
+traditional|형|전통적인
+ancient|형|고대의
+global|형|세계적인
+local|형|지역의
+public|형|공공의
+private|형|사적인
+personal|형|개인적인
+relationship|명|관계
+community|명|공동체
+population|명|인구; 개체군
+generation|명|세대
+organization|명|조직
+institution|명|기관
+government|명|정부
+policy|명|정책
+economy|명|경제
+resource|명|자원
+energy|명|에너지
+material|명|물질; 재료
+product|명|제품
+production|명|생산
+consumer|명|소비자
+consume|동|소비하다
+market|명|시장
+benefit|명·동|이익; 이익을 얻다
+cost|명|비용
+risk|명|위험
+threat|명|위협
+challenge|명|도전, 어려움
+opportunity|명|기회
+advantage|명|이점
+limit|명·동|한계; 제한하다
+pattern|명|패턴, 양식
+structure|명|구조
+function|명|기능
+role|명|역할
+element|명|요소
+feature|명|특징
+quality|명|질, 특성
+character|명|성격; 등장인물
+trait|명|특성
+habit|명|습관
+attitude|명|태도
+motivation|명|동기 부여
+reward|명|보상
+success|명|성공
+failure|명|실패
+mistake|명|실수
+learning|명|학습
+education|명|교육
+performance|명|수행; 성과
+task|명|과제
+activity|명|활동
+practice|명·동|연습; 관행; 연습하다
+event|명|사건
+history|명|역사
+historical|형|역사적인
+future|명|미래
+past|명|과거
+present|명·형|현재; 현재의
+period|명|기간; 시대
+moment|명|순간
+change|명·동|변화; 바꾸다
+growth|명|성장
+evolution|명|진화
+survive|동|살아남다
+survival|명|생존
+organism|명|유기체
+animal|명|동물
+plant|명|식물
+earth|명|지구; 흙
+climate|명|기후
+temperature|명|온도
+ocean|명|대양
+surface|명|표면
+health|명|건강
+disease|명|질병
+treatment|명|치료; 대우
+patient|명|환자
+medical|형|의학의
+art|명|예술
+artist|명|예술가
+music|명|음악
+literature|명|문학
+author|명|저자
+reader|명|독자
+audience|명|청중, 관객
+media|명|매체
+image|명|이미지
+object|명·동|물체; 대상; 반대하다
+subject|명|주제; 과목; 피실험자
+source|명|원천, 출처
+term|명|용어; 기간
+aspect|명|측면
+degree|명|정도
+level|명|수준
+amount|명|양
+rate|명|비율; 속도
+range|명|범위
+average|명·형|평균; 평균의

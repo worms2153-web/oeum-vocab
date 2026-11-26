@@ -1,0 +1,280 @@
+time|명|시간; 때; 번
+people|명|사람들
+year|명|해, 년
+day|명|날, 하루
+way|명|길; 방법
+thing|명|것, 물건
+man|명|남자; 사람
+world|명|세계, 세상
+life|명|삶, 인생; 생명
+hand|명|손
+part|명|부분; 역할
+child|명|아이
+eye|명|눈
+woman|명|여자
+place|명|장소, 곳
+work|동·명|일하다; 일, 직장
+week|명|주, 일주일
+case|명|경우; 사건
+point|명|요점; 점수; 지점
+number|명|숫자, 번호
+group|명|무리, 집단
+problem|명|문제
+fact|명|사실
+know|동|알다
+think|동|생각하다
+take|동|가져가다; (시간이) 걸리다
+see|동|보다
+come|동|오다
+want|동|원하다
+look|동|보다; ~처럼 보이다
+use|동·명|사용하다; 사용
+find|동|찾다, 발견하다
+give|동|주다
+tell|동|말하다, 알려 주다
+ask|동|묻다; 부탁하다
+seem|동|~처럼 보이다
+feel|동|느끼다
+try|동|노력하다; 시도하다
+leave|동|떠나다; 남기다
+call|동·명|부르다; 전화하다; 통화
+good|형|좋은
+new|형|새로운
+first|형·부|첫 번째의; 처음으로
+last|형·동|마지막의; 지난; 계속되다
+long|형|긴; 오랜
+great|형|훌륭한; 큰
+little|형|작은; 적은
+own|형·동|자신의; 소유하다
+other|형|다른
+old|형|늙은; 오래된
+right|형·명|옳은; 오른쪽의; 권리
+big|형|큰
+high|형|높은
+different|형|다른, 여러 가지의
+small|형|작은
+large|형|큰, 넓은
+next|형|다음의
+early|형·부|이른; 일찍
+young|형|젊은, 어린
+important|형|중요한
+few|형|몇몇의; 거의 없는
+public|형·명|공공의; 대중
+bad|형|나쁜
+same|형|같은
+able|형|~할 수 있는
+home|명·부|집; 집에
+house|명|집, 주택
+school|명|학교
+family|명|가족
+friend|명|친구
+money|명|돈
+question|명|질문; 문제
+story|명|이야기
+room|명|방; 공간
+mother|명|어머니
+father|명|아버지
+night|명|밤
+water|명|물
+book|명·동|책; 예약하다
+word|명|단어; 말
+country|명|나라; 시골
+city|명|도시
+food|명|음식
+car|명|자동차
+job|명|일자리, 직업
+idea|명|생각, 아이디어
+name|명·동|이름; 이름 짓다
+head|명·동|머리; 향하다
+face|명·동|얼굴; 직면하다
+door|명|문
+body|명|몸
+heart|명|심장; 마음
+morning|명|아침
+minute|명|분; 잠깐
+hour|명|시간
+month|명|달, 월
+moment|명|순간, 잠깐
+reason|명|이유
+kind|명·형|종류; 친절한
+area|명|지역; 분야
+side|명|쪽, 측면
+end|명·동|끝; 끝나다
+change|동·명|바꾸다; 변화; 거스름돈
+help|동·명|돕다; 도움
+start|동·명|시작하다; 시작
+show|동·명|보여 주다; 공연
+hear|동|듣다
+play|동·명|놀다; (경기·악기를) 하다; 연극
+run|동|달리다; 운영하다
+move|동|움직이다; 이사하다
+live|동·형|살다; 살아 있는; 생방송의
+believe|동|믿다
+bring|동|가져오다, 데려오다
+happen|동|일어나다, 생기다
+write|동|쓰다
+sit|동|앉다
+stand|동|서다; 참다
+lose|동|잃다; 지다
+pay|동·명|지불하다; 급여
+meet|동|만나다
+include|동|포함하다
+continue|동|계속하다
+learn|동|배우다
+lead|동|이끌다
+understand|동|이해하다
+watch|동·명|보다, 지켜보다; 손목시계
+follow|동|따라가다; 따르다
+stop|동|멈추다
+speak|동|말하다
+read|동|읽다
+spend|동|(돈·시간을) 쓰다
+grow|동|자라다; 기르다
+open|동·형|열다; 열린
+walk|동·명|걷다; 산책
+win|동|이기다; 얻다
+remember|동|기억하다
+buy|동|사다
+wait|동|기다리다
+send|동|보내다
+build|동|짓다, 만들다
+stay|동|머무르다
+fall|동·명|떨어지다; 가을
+reach|동|도착하다; 닿다
+kill|동|죽이다
+remain|동|남아 있다
+suggest|동|제안하다
+raise|동|올리다; 기르다
+pass|동|지나가다; 통과하다; 건네주다
+sell|동|팔다
+decide|동|결정하다
+return|동|돌아오다; 돌려주다
+explain|동|설명하다
+hope|동·명|바라다; 희망
+develop|동|발달하다; 개발하다
+carry|동|나르다, 가지고 다니다
+break|동·명|깨다; 고장 나다; 휴식
+receive|동|받다
+agree|동|동의하다
+plan|명·동|계획; 계획하다
+answer|명·동|대답; 대답하다
+worry|동·명|걱정하다; 걱정
+cook|동·명|요리하다; 요리사
+clean|동·형|청소하다; 깨끗한
+wash|동|씻다
+wear|동|입다, 착용하다
+drive|동|운전하다
+travel|동·명|여행하다; 여행
+visit|동·명|방문하다; 방문
+enjoy|동|즐기다
+choose|동|고르다
+forget|동|잊다
+hurry|동|서두르다
+borrow|동|빌리다
+lend|동|빌려주다
+invite|동|초대하다
+prepare|동|준비하다
+practice|동·명|연습하다; 연습
+order|동·명|주문하다; 명령; 순서
+check|동·명|확인하다; 계산서
+fix|동|고치다; 정하다
+share|동·명|나누다, 공유하다; 몫
+miss|동|그리워하다; 놓치다
+save|동|구하다; 저장하다; 아끼다
+fill|동|채우다
+hold|동|잡다; 열다(행사)
+throw|동|던지다
+catch|동|잡다
+cut|동|자르다
+drop|동|떨어뜨리다
+push|동|밀다
+pull|동|당기다
+turn|동·명|돌다; 켜다·끄다; 차례
+close|동·형|닫다; 가까운
+shut|동|닫다
+sleep|동·명|자다; 잠
+wake|동|깨다, 깨우다
+smile|동·명|미소 짓다; 미소
+laugh|동|웃다
+cry|동|울다; 외치다
+sing|동|노래하다
+dance|동·명|춤추다; 춤
+swim|동|수영하다
+climb|동|오르다
+jump|동|뛰다, 점프하다
+fly|동|날다
+rest|명·동|휴식; 나머지; 쉬다
+weather|명|날씨
+rain|명·동|비; 비가 오다
+snow|명·동|눈; 눈이 오다
+wind|명|바람
+sun|명|태양
+moon|명|달
+star|명|별
+sky|명|하늘
+sea|명|바다
+river|명|강
+mountain|명|산
+tree|명|나무
+flower|명|꽃
+animal|명|동물
+dog|명|개
+cat|명|고양이
+bird|명|새
+fish|명|물고기
+breakfast|명|아침 식사
+lunch|명|점심 식사
+dinner|명|저녁 식사
+meal|명|식사
+bread|명|빵
+rice|명|쌀, 밥
+meat|명|고기
+egg|명|달걀
+milk|명|우유
+coffee|명|커피
+tea|명|차
+fruit|명|과일
+vegetable|명|채소
+sugar|명|설탕
+salt|명|소금
+kitchen|명|부엌
+bathroom|명|욕실, 화장실
+bedroom|명|침실
+window|명|창문
+wall|명|벽
+floor|명|바닥; 층
+table|명|탁자; 표
+chair|명|의자
+bed|명|침대
+clothes|명|옷
+shirt|명|셔츠
+shoes|명|신발
+hat|명|모자
+bag|명|가방
+phone|명|전화기
+computer|명|컴퓨터
+picture|명|그림; 사진
+photo|명|사진
+music|명|음악
+movie|명|영화
+game|명|게임; 경기
+sport|명|운동, 스포츠
+team|명|팀
+ticket|명|표
+street|명|거리
+road|명|길, 도로
+bus|명|버스
+train|명|기차
+station|명|역
+airport|명|공항
+hospital|명|병원
+doctor|명|의사
+medicine|명|약; 의학
+store|명·동|가게; 저장하다
+shop|명·동|가게; 쇼핑하다
+market|명|시장
+restaurant|명|식당
+hotel|명|호텔
+bank|명|은행
+office|명|사무실
+company|명|회사; 동료

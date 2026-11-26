@@ -1,0 +1,321 @@
+accurate|형|정확한
+accuracy|명|정확성
+adequate|형|적절한, 충분한
+advance|명·동|진보; 발전하다; 미리
+in advance|부|미리
+advanced|형|고급의, 선진의
+alternative|명·형|대안; 대체의
+amend|동|수정하다
+analyze|동|분석하다
+anticipate|동|예상하다
+apparent|형|명백한
+appreciate|동|감사하다; 진가를 알다
+appropriate|형|적절한
+approximately|부|대략
+aspect|명|측면
+assure|동|보장하다, 확신시키다
+assist|동|돕다
+assistance|명|도움
+associate|동·명|연관 짓다; 동료
+attempt|명·동|시도; 시도하다
+attention|명|주의, 주목
+attract|동|끌어들이다
+attractive|형|매력적인
+authority|명|권한; 당국
+automatic|형|자동의
+automate|동|자동화하다
+avoid|동|피하다
+aware|형|알고 있는
+background|명|배경; 경력
+basis|명|기반, 기준
+beneficial|형|유익한
+capable|형|유능한
+capital|명|자본; 수도
+category|명|범주
+cause|명·동|원인; 일으키다
+caution|명|주의, 조심
+certificate|명|증명서
+certify|동|증명하다
+challenge|명|도전, 어려움
+characteristic|명·형|특징; 특유의
+circumstance|명|상황
+claim|명·동|주장; 청구(하다)
+clarify|동|명확히 하다
+combine|동|결합하다
+comment|명·동|논평; 의견을 말하다
+commercial|형·명|상업의; 광고 방송
+communicate|동|의사소통하다
+communication|명|의사소통
+compete|동|경쟁하다
+competition|명|경쟁; 대회
+competitor|명|경쟁자
+compile|동|편집하다, 모으다
+comply|동|따르다, 준수하다
+compliance|명|준수
+comprehensive|형|포괄적인
+conclude|동|결론짓다; 끝내다
+conduct|동·명|수행하다; 행동
+confidential|형|기밀의
+conflict|명·동|갈등; 충돌하다
+consecutive|형|연속적인
+consent|명·동|동의; 동의하다
+consequence|명|결과
+consider|동|고려하다
+consideration|명|고려
+consist|동|구성되다
+consistent|형|일관된
+construct|동|건설하다
+consult|동|상담하다
+consume|동|소비하다
+consumption|명|소비
+content|명|내용(물)
+convert|동|전환하다
+convince|동|확신시키다
+correct|형·동|올바른; 고치다
+correspond|동|일치하다; 편지를 주고받다
+correspondence|명|서신; 일치
+crucial|형|중대한
+customize|동|맞춤 제작하다
+damage|명·동|손상; 손상시키다
+decision|명|결정
+dedicated|형|헌신적인; 전용의
+define|동|정의하다
+definitely|부|분명히
+demonstrate|동|입증하다; 시연하다
+demonstration|명|시연; 시위
+deny|동|부인하다
+depend|동|의존하다
+dependable|형|믿을 만한
+designate|동|지정하다
+determine|동|결정하다; 알아내다
+diverse|형|다양한
+distribute|동|분배하다; 유통하다
+distribution|명|분배; 유통
+draw|동|끌다; 그리다
+durable|형|내구성 있는
+economic|형|경제의
+economical|형|경제적인, 절약하는
+economy|명|경제
+efficiency|명|효율
+eliminate|동|제거하다
+emphasize|동|강조하다
+enable|동|가능하게 하다
+encounter|동·명|맞닥뜨리다; 만남
+encourage|동|권장하다
+enhance|동|향상시키다
+ensure|동|보장하다
+enterprise|명|기업
+entitle|동|자격을 주다
+environment|명|환경
+environmental|형|환경의
+equip|동|장비를 갖추다
+essential|형|필수적인
+establish|동|설립하다
+estimate|동|추정하다
+evaluate|동|평가하다
+eventually|부|결국
+evident|형|분명한
+exceed|동|초과하다
+excellent|형|훌륭한
+exception|명|예외
+excess|명·형|초과; 초과한
+exclude|동|제외하다
+exhaust|동|지치게 하다; 다 써 버리다
+expansion|명|확장
+expectation|명|기대
+expertise|명|전문 지식
+explore|동|탐구하다
+export|명·동|수출; 수출하다
+import|명·동|수입; 수입하다
+facilitate|동|용이하게 하다
+factor|명|요인
+familiar|형|익숙한
+favorable|형|유리한; 호의적인
+flexible|형|유연한
+fluctuate|동|변동하다
+focus|명·동|초점; 집중하다
+former|형|이전의
+found|동|설립하다
+foundation|명|기초; 재단
+fund|명·동|자금; 자금을 대다
+generate|동|만들어 내다
+grant|명·동|보조금; 승인하다
+guarantee|명·동|보증; 보증하다
+hesitate|동|망설이다
+highly|부|매우
+identify|동|확인하다
+implement|동|시행하다
+impose|동|부과하다
+impress|동|감명을 주다
+impressive|형|인상적인
+incentive|명|장려책
+income|명|소득
+inconvenience|명|불편
+incorporate|동|포함하다
+indicate|동|나타내다
+individual|명·형|개인; 개인의
+inevitable|형|불가피한
+influence|명·동|영향; 영향을 주다
+initial|형|처음의
+innovative|형|혁신적인
+innovation|명|혁신
+insight|명|통찰력
+inspect|동|점검하다
+inspection|명|점검
+inspector|명|검사관
+insurance|명|보험
+intend|동|의도하다
+interrupt|동|방해하다
+introduce|동|도입하다; 소개하다
+involve|동|포함하다; 관련시키다
+judge|동·명|판단하다; 판사
+justify|동|정당화하다
+lack|명·동|부족; 부족하다
+lately|부|최근에
+leading|형|선두의
+leave|명|휴가
+legal|형|법률의
+likely|형|~할 것 같은
+link|명·동|연결; 연결하다
+maintain|동|유지하다
+mainly|부|주로
+manner|명|방식; 예의
+measure|명·동|조치; 측정하다
+mention|동|언급하다
+method|명|방법
+minimum|명·형|최소; 최소의
+maximum|명·형|최대; 최대의
+modify|동|수정하다
+monitor|동·명|감시하다; 화면
+motivate|동|동기를 부여하다
+necessary|형|필요한
+nevertheless|부|그럼에도 불구하고
+numerous|형|많은
+obtain|동|얻다
+occupation|명|직업
+occupy|동|차지하다
+occur|동|발생하다
+official|형·명|공식적인; 공무원
+ongoing|형|진행 중인
+opportunity|명|기회
+outstanding|형|뛰어난; 미지불의
+overtime|명·부|초과 근무; 시간 외로
+oversee|동|감독하다
+participation|명|참여
+perform|동|수행하다; 공연하다
+period|명|기간
+personal|형|개인의
+persuade|동|설득하다
+phase|명|단계
+portion|명|부분, 몫
+possess|동|소유하다
+potential|형·명|잠재적인; 잠재력
+practical|형|실용적인
+precise|형|정확한
+prefer|동|선호하다
+preference|명|선호
+preliminary|형|예비의
+premium|명|보험료; 할증금
+presence|명|존재; 참석
+preserve|동|보존하다
+prevent|동|막다
+primary|형|주요한
+principal|형|주요한
+proceed|동|진행하다
+productive|형|생산적인
+productivity|명|생산성
+profession|명|직업
+professional|형·명|전문적인; 전문가
+profitable|형|수익성 있는
+prohibit|동|금지하다
+prominent|형|저명한
+prompt|형·동|즉각적인; 촉구하다
+proper|형|적절한
+proposal|명|제안
+propose|동|제안하다
+prospect|명|전망
+prospective|형|장래의, 유망한
+protect|동|보호하다
+prove|동|증명하다
+pursue|동|추구하다
+qualified|형|자격을 갖춘
+quantity|명|양
+range|명|범위
+reasonably|부|합리적으로; 꽤
+recommend|동|추천하다
+recommendation|명|추천(서)
+record|명·동|기록; 기록하다
+recover|동|회복하다
+refer|동|참조하다; 언급하다
+reflect|동|반영하다
+reject|동|거절하다
+relevant|형|관련 있는
+rely|동|의지하다
+remarkable|형|놀라운
+remove|동|제거하다
+represent|동|대표하다; 나타내다
+reputation|명|명성
+request|명·동|요청; 요청하다
+reserve|동|예약하다
+resource|명|자원
+restore|동|복구하다
+restrict|동|제한하다
+restriction|명|제한
+retain|동|유지하다
+reveal|동|드러내다
+revenue|명|수입
+routine|명·형|일상; 일상적인
+safety|명|안전
+secure|동·형|확보하다; 안전한
+security|명|보안
+select|동|선택하다
+selection|명|선택; 품목
+serve|동|제공하다; 근무하다
+share|명·동|몫; 주식; 공유하다
+shift|명·동|교대 근무; 바꾸다
+shortage|명|부족
+showcase|동|선보이다
+situation|명|상황
+sophisticated|형|정교한
+spacious|형|넓은
+specialize|동|전문으로 하다
+specify|동|명시하다
+stable|형|안정적인
+state|동·명|진술하다; 상태; 주
+statement|명|성명; 명세서
+steady|형|꾸준한
+strategic|형|전략적인
+strict|형|엄격한
+subject to|형|~의 대상인; ~하기 쉬운
+subsequent|형|그 다음의
+substitute|명·동|대체물; 대신하다
+sufficient|형|충분한
+suitable|형|적합한
+summit|명|정상 회담
+superior|형|우수한
+supervision|명|감독
+surpass|동|능가하다
+surround|동|둘러싸다
+sustainable|형|지속 가능한
+technical|형|기술적인
+technique|명|기법
+technology|명|기술
+tentative|형|잠정적인
+thorough|형|철저한
+thoroughly|부|철저히
+transport|동·명|수송하다; 수송
+typical|형|전형적인
+undergo|동|겪다
+unique|형|독특한
+upcoming|형|다가오는
+urge|동|촉구하다
+utilize|동|활용하다
+vary|동|다르다
+verify|동|확인하다
+via|전|~을 경유하여
+visible|형|보이는
+waive|동|면제하다
+workforce|명|노동력
+workplace|명|직장
+worth|형|가치가 있는
+yield|동·명|산출하다; 수익

@@ -1,0 +1,422 @@
+accelerate|동|가속하다
+accessible|형|접근 가능한
+accommodate|동|수용하다
+accurate|형|정확한
+accuse|동|고발하다; 비난하다
+activate|동|활성화하다
+adhere|동|고수하다; 들러붙다
+admit|동|인정하다; 입장을 허락하다
+advent|명|출현, 도래
+adverse|형|불리한, 해로운
+aesthetic|형|미적인
+agriculture|명|농업
+alert|형·동|경계하는; 알리다
+allocate|동|할당하다
+alternative|명·형|대안; 대안의
+altruism|명|이타주의
+amateur|명|아마추어
+amuse|동|즐겁게 하다
+analogy|명|유사, 비유
+anticipate|동|예상하다
+antibiotic|명|항생제
+apologize|동|사과하다
+applause|명|박수
+arbitrary|형|임의적인
+archaeology|명|고고학
+arrogant|형|오만한
+articulate|동·형|분명히 표현하다; 표현력 있는
+aspire|동|열망하다
+assert|동|주장하다
+asset|명|자산
+astonish|동|깜짝 놀라게 하다
+astronomy|명|천문학
+attain|동|이루다
+audible|형|들리는
+authorize|동|권한을 주다
+autonomy|명|자율성
+barrier|명|장벽
+barely|부|간신히; 거의 ~않다
+bear|동|견디다; 낳다
+betray|동|배신하다
+bond|명|유대; 채권
+breakthrough|명|돌파구
+brilliant|형|훌륭한; 빛나는
+budget|명|예산
+bully|동·명|괴롭히다; 괴롭히는 사람
+bureaucracy|명|관료제
+cancer|명|암
+capable|형|~할 수 있는
+carbon|명|탄소
+casual|형|평상시의; 무심한
+cell|명|세포; 감방
+chaos|명|혼돈
+chemical|형·명|화학의; 화학 물질
+chronic|형|만성적인
+circulate|동|순환하다
+citizen|명|시민
+clarify|동|명확히 하다
+cling|동|매달리다
+coherent|형|일관성 있는
+collaborate|동|협력하다
+collective|형|집단의
+colony|명|식민지; 군집
+commerce|명|상업
+commodity|명|상품
+compassion|명|연민
+compatible|형|호환되는; 양립할 수 있는
+complement|동·명|보완하다; 보완물
+compliment|명·동|칭찬; 칭찬하다
+comprise|동|구성하다
+compromise|명·동|타협; 타협하다
+compulsory|형|의무적인
+conceive|동|상상하다; 생각해 내다
+condemn|동|비난하다
+confess|동|고백하다
+confine|동|제한하다; 가두다
+congestion|명|혼잡
+consent|명|동의
+considerable|형|상당한
+consult|동|상담하다; 참고하다
+contaminate|동|오염시키다
+contemplate|동|숙고하다
+content|형·명|만족하는; 내용
+contract|명·동|계약; 수축하다
+contrary|형·명|반대의; 반대
+controversial|형|논란이 많은
+conversion|명|전환
+cooperation|명|협력
+corporate|형|기업의
+correlation|명|상관관계
+counterpart|명|상대방, 대응물
+courage|명|용기
+crack|명·동|틈; 금이 가다
+craft|명|공예; 기술
+credible|형|믿을 수 있는
+crew|명|승무원
+crime|명|범죄
+criminal|명·형|범죄자; 범죄의
+crop|명|농작물
+crude|형|조잡한; 천연 그대로의
+cruel|형|잔인한
+cue|명|신호, 단서
+cure|명·동|치료법; 치료하다
+custom|명|관습
+damp|형|축축한
+dawn|명|새벽
+debate|명·동|토론; 토론하다
+decay|동·명|부패하다; 부패
+deceive|동|속이다
+declare|동|선언하다
+decorate|동|장식하다
+defect|명|결함
+deficit|명|적자; 부족
+delay|동·명|미루다; 지연
+delicate|형|섬세한
+delight|명·동|기쁨; 기쁘게 하다
+democratic|형|민주적인
+dense|형|빽빽한
+deposit|명·동|퇴적물; 예금하다
+depression|명|우울; 불황
+descend|동|내려가다
+designate|동|지정하다
+desperate|형|절박한
+destiny|명|운명
+detail|명|세부 사항
+deteriorate|동|악화되다
+devastate|동|황폐하게 하다
+deviate|동|벗어나다
+digest|동|소화하다
+dilemma|명|딜레마, 진퇴양난
+disaster|명|재난
+discard|동|버리다
+discern|동|분별하다
+disclose|동|폭로하다
+discourse|명|담론
+dispose|동|처리하다
+disrupt|동|방해하다
+dissolve|동|녹이다; 해산하다
+distress|명|고통
+disturb|동|방해하다
+divine|형|신성한
+doctrine|명|교리, 원칙
+dominant|형|지배적인
+drain|동·명|배수하다; 배수관
+drift|동|표류하다
+drought|명|가뭄
+dwell|동|거주하다; 곱씹다
+edible|형|먹을 수 있는
+elderly|형|나이 든
+elevate|동|올리다
+eloquent|형|웅변의
+embody|동|구현하다
+emission|명|배출
+emit|동|내뿜다
+empire|명|제국
+empower|동|권한을 주다
+enable|동|가능하게 하다
+enclose|동|둘러싸다; 동봉하다
+endeavor|명·동|노력; 노력하다
+enforce|동|시행하다
+enrich|동|풍요롭게 하다
+entitle|동|자격을 주다
+equality|명|평등
+equip|동|갖추다
+era|명|시대
+erase|동|지우다
+erode|동|침식하다
+erupt|동|분출하다
+essence|명|본질
+eternal|형|영원한
+ethnic|형|민족의
+evaporate|동|증발하다
+exceptional|형|특출한
+exclusive|형|배타적인; 독점적인
+exert|동|(힘을) 쓰다
+exhaust|동|지치게 하다
+expedition|명|탐험
+expertise|명|전문 지식
+expire|동|만료되다
+exposure|명|노출
+extensive|형|광범위한
+extract|동·명|추출하다; 추출물
+fabric|명|직물; 구조
+facility|명|시설
+fairly|부|꽤; 공정하게
+fallacy|명|오류
+famine|명|기근
+fascinate|동|매혹하다
+feast|명|축제, 잔치
+fierce|형|사나운; 격렬한
+finance|명|재정
+flaw|명|결점
+flee|동|달아나다
+fluid|명·형|유체; 유동적인
+forge|동|위조하다; 구축하다
+formula|명|공식
+fossil|명|화석
+fraction|명|일부; 분수
+fragment|명|조각
+frontier|명|국경; 미개척 영역
+fuel|명|연료
+fury|명|분노
+gender|명|성별
+gravity|명|중력; 심각성
+grief|명|슬픔
+habitual|형|습관적인
+halt|동·명|멈추다; 정지
+hardship|명|고난
+harsh|형|가혹한
+harvest|명·동|수확; 수확하다
+hazard|명|위험
+heritage|명|유산
+hinder|동|방해하다
+hollow|형|속이 빈
+horizon|명|지평선
+hospitality|명|환대
+humid|형|습한
+hunger|명|굶주림
+ideal|형·명|이상적인; 이상
+ignorance|명|무지
+illuminate|동|밝히다
+immigrant|명|이민자
+imperative|형|필수적인
+implication|명|함의; 영향
+inadequate|형|불충분한
+incline|동|기울다; ~하고 싶게 하다
+inclusive|형|포괄적인
+incredible|형|믿을 수 없는
+indispensable|형|필수 불가결한
+industrial|형|산업의
+inequality|명|불평등
+inflation|명|물가 상승
+inhabit|동|거주하다
+inhibit|동|억제하다
+injustice|명|불공평
+innocent|형|무죄의; 순진한
+inquiry|명|탐구; 문의
+insect|명|곤충
+installation|명|설치
+integrate|동|통합하다
+integrity|명|진실성
+interval|명|간격
+intimacy|명|친밀함
+invaluable|형|매우 귀중한
+irony|명|아이러니, 반어
+irrigation|명|관개
+journalism|명|언론
+landfill|명|쓰레기 매립지
+latter|형·명|후자의; 후자
+legacy|명|유산
+lessen|동|줄이다
+liable|형|~하기 쉬운; 책임 있는
+linger|동|오래 머물다
+livestock|명|가축
+loyalty|명|충성
+magnify|동|확대하다
+mammal|명|포유동물
+mandatory|형|의무적인
+marine|형|바다의
+massive|형|거대한
+meditation|명|명상
+mere|형|단순한, ~에 불과한
+metaphor|명|은유
+microscope|명|현미경
+mineral|명|광물
+miracle|명|기적
+moderate|형|적당한; 온건한
+molecule|명|분자
+monotonous|형|단조로운
+mourn|동|애도하다
+mutation|명|돌연변이
+naive|형|순진한
+nationality|명|국적
+navigate|동|길을 찾다; 항해하다
+nonetheless|부|그럼에도 불구하고
+norm|명|규범
+notion|명|개념
+nuclear|형|핵의
+numerous|형|수많은
+obese|형|비만인
+odd|형|이상한; 홀수의
+offspring|명|자손
+ongoing|형|진행 중인
+oral|형|구두의; 입의
+outbreak|명|발발
+output|명|산출; 출력
+outweigh|동|~보다 더 크다
+oxygen|명|산소
+paradox|명|역설
+parallel|형·명|평행한; 유사점
+paralyze|동|마비시키다
+peculiar|형|이상한; 특유의
+peer|명|또래, 동료
+penalty|명|처벌; 벌금
+pension|명|연금
+perceive|동|인식하다
+peripheral|형|주변의
+pharmacy|명|약국
+plausible|형|그럴듯한
+pledge|명·동|맹세; 맹세하다
+plunge|동|뛰어들다; 급락하다
+poverty|명|가난
+pragmatic|형|실용적인
+praise|명·동|칭찬; 칭찬하다
+precaution|명|예방책
+predecessor|명|전임자
+predominant|형|두드러진
+pregnant|형|임신한
+premise|명|전제
+prescribe|동|처방하다
+presume|동|추정하다
+prevalent|형|널리 퍼진
+proficiency|명|능숙함
+prolong|동|연장하다
+prone|형|~하기 쉬운
+property|명|재산; 특성
+prophecy|명|예언
+prosecute|동|기소하다
+protein|명|단백질
+provision|명|제공; 조항
+quantity|명|양
+quest|명|탐색
+radiation|명|방사선
+rage|명|분노
+readily|부|쉽게; 기꺼이
+recession|명|경기 침체
+reciprocal|형|상호의
+reckless|형|무모한
+reconcile|동|화해시키다
+recruit|동|모집하다
+refine|동|정제하다; 다듬다
+refugee|명|난민
+rehearse|동|연습하다
+reign|명·동|통치; 통치하다
+reject|동|거부하다
+relieve|동|완화하다
+repetitive|형|반복적인
+reside|동|거주하다
+resilience|명|회복력
+respective|형|각각의
+restrain|동|억제하다
+retrieve|동|되찾다
+revise|동|수정하다
+revive|동|되살리다
+rhetoric|명|수사(법)
+ridiculous|형|우스꽝스러운
+rotate|동|회전하다
+routine|명|일상
+ruin|동·명|망치다; 폐허
+sanitation|명|위생
+saturate|동|포화시키다
+scent|명|향기
+scholar|명|학자
+scrutiny|명|정밀 조사
+sculpture|명|조각품
+sediment|명|퇴적물
+sentiment|명|감정; 정서
+sheer|형|순전한
+shrink|동|줄어들다
+simulate|동|모의 실험하다
+skeleton|명|뼈대
+soak|동|적시다
+solitary|형|혼자의
+sophomore|명|2학년생
+sovereign|형|주권의
+spectacle|명|광경
+speculate|동|추측하다
+stake|명|지분; 이해관계
+stance|명|입장
+statistics|명|통계(학)
+sterile|형|불임의; 살균한
+stereotype|명|고정 관념
+stimulus|명|자극
+stubborn|형|고집 센
+subsidy|명|보조금
+suburb|명|교외
+sue|동|고소하다
+superstition|명|미신
+surplus|명|흑자; 잉여
+suspend|동|중단하다; 매달다
+swift|형|신속한
+synthesis|명|종합; 합성
+tame|형·동|길든; 길들이다
+tedious|형|지루한
+temperament|명|기질
+tempt|동|유혹하다
+terrain|명|지형
+textile|명|직물
+thereby|부|그렇게 함으로써
+thermal|형|열의
+thorough|형|철저한
+token|명|표시; 토큰
+toxic|형|유독한
+trace|명·동|흔적; 추적하다
+trait|명|특성
+transaction|명|거래
+transplant|명·동|이식; 이식하다
+trivial|형|사소한
+tropical|형|열대의
+undermine|동|약화시키다
+unify|동|통합하다
+upbringing|명|양육
+uphold|동|지지하다
+utmost|형|최대한의
+vaccine|명|백신
+verify|동|검증하다
+versatile|형|다재다능한
+vertical|형|수직의
+horizontal|형|수평의
+vessel|명|그릇; 배; 혈관
+veteran|명|베테랑; 참전 용사
+vibrate|동|진동하다
+vigorous|형|활발한
+virus|명|바이러스
+volcano|명|화산
+volume|명|양; 부피; 음량
+wage|명|임금
+warrant|동·명|정당화하다; 영장
+weave|동|엮다
+whereas|접|~인 반면에
+wildlife|명|야생 생물
+wither|동|시들다
+zeal|명|열의

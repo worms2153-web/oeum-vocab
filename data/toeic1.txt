@@ -1,0 +1,282 @@
+available|형|이용 가능한; 시간이 있는
+provide|동|제공하다
+require|동|요구하다
+include|동|포함하다
+offer|동·명|제공하다; 제안
+receive|동|받다
+service|명|서비스; 근무
+customer|명|고객
+client|명|고객, 의뢰인
+product|명|제품
+company|명|회사
+employee|명|직원
+employer|명|고용주
+manager|명|관리자
+staff|명|직원(전체)
+department|명|부서
+office|명|사무실
+meeting|명|회의
+conference|명|회의, 학회
+schedule|명·동|일정; 일정을 잡다
+reservation|명|예약
+appointment|명|약속; 임명
+deadline|명|마감 기한
+project|명|프로젝트, 사업
+report|명·동|보고서; 보고하다
+document|명|문서
+contract|명|계약(서)
+agreement|명|합의, 협정
+proposal|명|제안(서)
+budget|명|예산
+expense|명|비용, 지출
+cost|명|비용
+price|명|가격
+payment|명|지불
+invoice|명|송장, 청구서
+receipt|명|영수증
+order|명·동|주문; 주문하다
+shipment|명|배송(품)
+delivery|명|배달
+package|명|소포; 포장
+warehouse|명|창고
+inventory|명|재고(목록)
+supply|명·동|공급; 공급하다
+supplier|명|공급업체
+purchase|명·동|구매; 구매하다
+refund|명·동|환불; 환불하다
+exchange|명·동|교환; 교환하다
+warranty|명|품질 보증(서)
+repair|명·동|수리; 수리하다
+maintenance|명|유지 보수
+equipment|명|장비
+device|명|장치
+facility|명|시설
+location|명|위치; 지점
+branch|명|지점, 지사
+headquarters|명|본사
+firm|명·형|회사; 확고한
+corporation|명|기업
+industry|명|산업
+market|명|시장
+sales|명|매출; 영업
+revenue|명|수익
+profit|명|이익
+loss|명|손실
+increase|동·명|증가하다; 증가
+decrease|동·명|감소하다; 감소
+growth|명|성장
+decline|동·명|감소하다; 거절하다; 감소
+expand|동|확장하다
+reduce|동|줄이다
+improve|동|개선하다
+develop|동|개발하다
+launch|동·명|출시하다; 출시
+release|동·명|출시하다; 공개하다; 발표
+announce|동|발표하다
+announcement|명|발표, 공지
+advertise|동|광고하다
+advertisement|명|광고
+promotion|명|승진; 판촉
+promote|동|승진시키다; 홍보하다
+campaign|명|캠페인, 운동
+brand|명|상표, 브랜드
+survey|명|설문 조사
+feedback|명|의견, 피드백
+review|명·동|검토; 후기; 검토하다
+analysis|명|분석
+research|명|연구, 조사
+data|명|자료
+result|명|결과
+performance|명|실적; 공연
+quality|명|품질
+standard|명|기준
+policy|명|정책, 방침
+procedure|명|절차
+process|명·동|과정; 처리하다
+regulation|명|규정
+requirement|명|필요조건
+qualification|명|자격
+application|명|지원(서); 적용
+apply|동|지원하다; 적용하다
+applicant|명|지원자
+candidate|명|후보자
+position|명|직위, 일자리
+interview|명·동|면접; 면접하다
+hire|동|고용하다
+recruit|동|모집하다
+resume|명|이력서
+reference|명|추천서; 참고
+experience|명|경력, 경험
+skill|명|기술, 능력
+training|명|교육, 훈련
+workshop|명|연수회
+seminar|명|세미나
+session|명|(활동) 시간, 회기
+presentation|명|발표
+attend|동|참석하다
+participate|동|참가하다
+register|동|등록하다
+registration|명|등록
+enroll|동|등록하다
+confirm|동|확인하다
+confirmation|명|확인
+cancel|동|취소하다
+postpone|동|연기하다
+delay|명·동|지연; 지연시키다
+reschedule|동|일정을 변경하다
+arrange|동|준비하다, 배열하다
+arrangement|명|준비; 배치
+organize|동|조직하다, 준비하다
+coordinate|동|조정하다
+manage|동|관리하다; 해내다
+supervise|동|감독하다
+supervisor|명|감독자, 상사
+colleague|명|동료
+coworker|명|동료
+assistant|명|조수, 보조
+director|명|이사; 감독
+executive|명·형|임원; 경영의
+president|명|사장; 대통령
+board|명|이사회; 게시판
+committee|명|위원회
+shareholder|명|주주
+investor|명|투자자
+invest|동|투자하다
+investment|명|투자
+finance|명|재무, 금융
+financial|형|재정의
+account|명|계좌; 거래처
+accounting|명|회계
+tax|명|세금
+fee|명|요금, 수수료
+charge|명·동|요금; 청구하다
+rate|명|요금; 비율
+estimate|명·동|견적; 추정하다
+quote|명·동|견적; 인용하다
+approve|동|승인하다
+approval|명|승인
+authorize|동|권한을 주다
+permit|명·동|허가증; 허락하다
+permission|명|허락
+submit|동|제출하다
+complete|동·형|완료하다; 완전한
+fill out|동|(서식을) 작성하다
+form|명|양식, 서식
+sign|동·명|서명하다; 표지판
+signature|명|서명
+attach|동|첨부하다
+attachment|명|첨부 파일
+forward|동|전달하다
+contact|동·명|연락하다; 연락
+inquiry|명|문의
+inquire|동|문의하다
+respond|동|응답하다
+response|명|응답
+notify|동|알리다
+notice|명|공지; 통지
+inform|동|알리다
+remind|동|상기시키다
+reminder|명|알림
+update|명·동|갱신; 갱신하다
+detail|명|세부 사항
+description|명|설명
+instruction|명|지시, 설명서
+manual|명|설명서
+guideline|명|지침
+direction|명|지시; 방향
+assign|동|배정하다
+assignment|명|과제, 임무
+task|명|업무, 일
+responsibility|명|책임
+responsible|형|책임이 있는
+duty|명|직무, 의무
+handle|동|처리하다
+deal with|동|처리하다
+resolve|동|해결하다
+solution|명|해결책
+issue|명·동|문제; 발행하다
+concern|명·동|우려; 관련되다
+complaint|명|불만
+satisfaction|명|만족
+satisfied|형|만족한
+reliable|형|믿을 수 있는
+efficient|형|효율적인
+effective|형|효과적인
+convenient|형|편리한
+affordable|형|(가격이) 알맞은
+reasonable|형|합리적인; 적당한
+competitive|형|경쟁력 있는
+successful|형|성공적인
+current|형|현재의
+recent|형|최근의
+previous|형|이전의
+upcoming|형|다가오는
+annual|형|연례의, 매년의
+quarterly|형|분기별의
+monthly|형|매월의
+temporary|형|임시의
+permanent|형|영구적인; 정규직의
+full-time|형|정규직의
+part-time|형|시간제의
+additional|형|추가의
+extra|형|추가의
+various|형|다양한
+several|형|몇몇의
+entire|형|전체의
+specific|형|구체적인
+particular|형|특정한
+general|형|일반적인
+main|형|주요한
+major|형|주요한
+minor|형|작은, 사소한
+significant|형|상당한; 중요한
+considerable|형|상당한
+substantial|형|상당한
+sufficient|형|충분한
+limited|형|제한된
+unlimited|형|무제한의
+exclusive|형|독점적인
+complimentary|형|무료의; 칭찬하는
+valid|형|유효한
+expired|형|만료된
+eligible|형|자격이 있는
+mandatory|형|의무적인
+optional|형|선택적인
+urgent|형|긴급한
+immediate|형|즉각적인
+immediately|부|즉시
+promptly|부|즉시; 정각에
+currently|부|현재
+recently|부|최근에
+previously|부|이전에
+approximately|부|대략
+nearly|부|거의
+shortly|부|곧
+temporarily|부|임시로
+regularly|부|정기적으로
+frequently|부|자주
+occasionally|부|가끔
+directly|부|직접
+separately|부|따로
+accordingly|부|그에 따라
+therefore|부|그러므로
+however|부|그러나
+otherwise|부|그렇지 않으면
+moreover|부|게다가
+furthermore|부|더욱이
+in addition|부|게다가
+as a result|부|결과적으로
+due to|전|~ 때문에
+because of|전|~ 때문에
+according to|전|~에 따르면
+regarding|전|~에 관하여
+concerning|전|~에 관하여
+despite|전|~에도 불구하고
+in spite of|전|~에도 불구하고
+instead of|전|~ 대신에
+prior to|전|~ 전에
+following|전·형|~ 후에; 다음의
+throughout|전|~ 내내
+within|전|~ 이내에
+beyond|전|~을 넘어서
+upon|전|~하자마자

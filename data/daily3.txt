@@ -1,0 +1,306 @@
+appointment|명|약속, 예약
+reservation|명|예약
+schedule|명·동|일정; 일정을 잡다
+address|명|주소
+password|명|비밀번호
+account|명|계좌; 계정
+card|명|카드
+cash|명|현금
+change|명|거스름돈
+receipt|명|영수증
+discount|명|할인
+sale|명|판매; 할인 판매
+menu|명|메뉴
+dessert|명|디저트
+snack|명|간식
+drink|명·동|음료; 마시다
+bill|명|계산서; 고지서; 지폐
+tip|명|팁; 조언
+taxi|명|택시
+subway|명|지하철
+flight|명|비행; 항공편
+passport|명|여권
+luggage|명|짐, 수하물
+map|명|지도
+direction|명|방향; (복수) 길 안내
+traffic|명|교통(량)
+parking|명|주차
+gas|명|기체; 휘발유
+seat|명|좌석
+line|명|줄; 선
+floor|명|층
+elevator|명|엘리베이터
+stairs|명|계단
+entrance|명|입구
+exit|명|출구
+toilet|명|화장실; 변기
+pharmacy|명|약국
+clinic|명|진료소, 의원
+nurse|명|간호사
+dentist|명|치과 의사
+symptom|명|증상
+cough|명·동|기침; 기침하다
+injury|명|부상
+blood|명|피
+diet|명|식단; 다이어트
+weight|명|무게, 체중
+sleep|명|잠
+stress|명|스트레스
+mood|명|기분
+feeling|명|느낌, 감정
+emotion|명|감정
+fear|명|두려움
+joy|명|기쁨
+surprise|명·동|놀라움; 놀라게 하다
+secret|명·형|비밀; 비밀의
+truth|명|진실
+lie|명|거짓말
+joke|명|농담
+hobby|명|취미
+camera|명|카메라
+song|명|노래
+concert|명|콘서트
+art|명|미술, 예술
+drawing|명|그림
+painting|명|그림(채색화)
+novel|명|소설
+magazine|명|잡지
+newspaper|명|신문
+internet|명|인터넷
+website|명|웹사이트
+screen|명|화면
+battery|명|배터리
+charger|명|충전기
+app|명|앱
+video|명|영상
+channel|명|채널
+online|형·부|온라인의; 온라인으로
+download|동|내려받다
+upload|동|올리다
+search|동·명|찾다, 검색하다; 검색
+click|동|누르다, 클릭하다
+delete|동|지우다
+type|명·동|종류; 타자 치다
+print|동|인쇄하다
+copy|명·동|복사본; 복사하다
+email|명·동|이메일; 이메일을 보내다
+text|명·동|글; 문자를 보내다
+chat|동·명|이야기하다; 대화
+post|명·동|게시물; 우편; 올리다
+online|부|온라인으로
+uniform|명|교복, 제복
+jacket|명|재킷
+coat|명|외투
+pants|명|바지
+skirt|명|치마
+socks|명|양말
+glasses|명|안경
+ring|명|반지
+pocket|명|주머니
+button|명|단추; 버튼
+size|명|치수
+style|명|스타일, 방식
+fashion|명|유행; 패션
+blanket|명|담요
+pillow|명|베개
+sofa|명|소파
+desk|명|책상
+shelf|명|선반
+drawer|명|서랍
+closet|명|옷장
+fridge|명|냉장고
+oven|명|오븐
+sink|명|싱크대
+light|명|불, 전등
+lamp|명|램프, 전등
+clock|명|시계(벽·탁상)
+calendar|명|달력
+pen|명|펜
+pencil|명|연필
+eraser|명|지우개
+notebook|명|공책
+dictionary|명|사전
+page|명|쪽, 페이지
+note|명·동|메모; 주의하다
+sentence|명|문장; 형벌
+grammar|명|문법
+meaning|명|의미
+spelling|명|철자
+pronounce|동|발음하다
+repeat|동|반복하다
+spell|동|철자를 말하다
+translate|동|번역하다
+memorize|동|암기하다
+review|동·명|복습하다; 검토(하다); 후기
+quiz|명|퀴즈, 간단한 시험
+score|명|점수
+grade|명|성적; 학년
+exam|명|시험
+pass|동|합격하다
+fail|동|떨어지다, 실패하다
+major|명·형|전공; 주요한
+college|명|대학
+university|명|대학교
+graduate|동·명|졸업하다; 졸업생
+classmate|명|반 친구
+club|명|동아리
+team|명|팀
+coach|명|코치
+player|명|선수
+match|명·동|경기; 성냥; 어울리다
+goal|명|목표; 골
+race|명|경주; 인종
+prize|명|상
+winner|명|우승자
+ball|명|공
+bike|명|자전거
+walk|명|산책
+picnic|명|소풍
+camping|명|캠핑
+festival|명|축제
+wedding|명|결혼식
+gift|명|선물
+present|명·형|선물; 현재; 참석한
+card|명|카드
+candle|명|양초
+cake|명|케이크
+dish|명|접시; 요리
+soup|명|수프, 국
+noodle|명|국수, 면
+salad|명|샐러드
+sandwich|명|샌드위치
+chicken|명|닭; 닭고기
+beef|명|소고기
+pork|명|돼지고기
+apple|명|사과
+banana|명|바나나
+orange|명|오렌지
+grape|명|포도
+strawberry|명|딸기
+potato|명|감자
+tomato|명|토마토
+onion|명|양파
+carrot|명|당근
+cheese|명|치즈
+butter|명|버터
+oil|명|기름
+juice|명|주스
+water|명|물
+ice cream|명|아이스크림
+chocolate|명|초콜릿
+cookie|명|쿠키
+hungry|형|배고픈
+alone|형·부|혼자인; 혼자
+lonely|형|외로운
+friendly|형|친근한
+polite|형|공손한
+rude|형|무례한
+honest|형|정직한
+lazy|형|게으른
+smart|형|똑똑한
+clever|형|영리한
+careful|형|조심하는
+careless|형|부주의한
+brave|형|용감한
+shy|형|수줍은
+calm|형|차분한
+gentle|형|온화한
+proud|형|자랑스러운
+jealous|형|질투하는
+upset|형|속상한
+worried|형|걱정하는
+surprised|형|놀란
+confused|형|혼란스러운
+embarrassed|형|당황한
+satisfied|형|만족한
+comfortable|형|편안한
+convenient|형|편리한
+useful|형|유용한
+helpful|형|도움이 되는
+necessary|형|필요한
+enough|형|충분한
+crowded|형|붐비는
+noisy|형|시끄러운
+clean|형|깨끗한
+dirty|형|더러운
+messy|형|지저분한
+broken|형|고장 난; 깨진
+new|형|새로운
+modern|형|현대의
+traditional|형|전통적인
+local|형|지역의
+foreign|형|외국의
+national|형|국가의
+international|형|국제적인
+public|형|공공의
+private|형|사적인, 개인의
+personal|형|개인적인
+daily|형·부|매일의; 매일
+weekly|형|매주의
+monthly|형|매달의
+recent|형|최근의
+recently|부|최근에
+nearly|부|거의
+exactly|부|정확히
+carefully|부|조심스럽게
+quickly|부|빨리
+slowly|부|천천히
+easily|부|쉽게
+hardly|부|거의 ~않다
+once|부|한 번; 한때
+twice|부|두 번
+ever|부|언젠가; 한 번이라도
+yet|부|아직; 벌써
+just|부|방금; 단지
+only|부·형|오직; 유일한
+also|부|또한
+either|부|(부정문) ~도 역시
+else|부|그 밖에
+ago|부|~ 전에
+away|부|떨어져; 멀리
+forward|부|앞으로
+online|형|온라인의
+unfortunately|부|유감스럽게도
+luckily|부|운 좋게
+of course|부|물론
+lucky|형|운이 좋은
+answer|동|대답하다; (전화를) 받다
+reply|동·명|답하다; 답장
+agree|동|동의하다
+refuse|동|거절하다
+accept|동|받아들이다
+deny|동|부인하다
+admit|동|인정하다
+allow|동|허락하다
+forgive|동|용서하다
+blame|동|탓하다
+bother|동|귀찮게 하다
+disturb|동|방해하다
+interrupt|동|끼어들다
+annoy|동|짜증나게 하다
+encourage|동|격려하다
+support|동·명|지지하다; 지원
+protect|동|보호하다
+care|동·명|신경 쓰다; 돌봄
+look after|동|돌보다
+take care of|동|돌보다; 처리하다
+pick up|동|줍다; 데리러 가다
+put on|동|입다
+take off|동|벗다; 이륙하다
+turn on|동|켜다
+turn off|동|끄다
+get up|동|일어나다
+give up|동|포기하다
+find out|동|알아내다
+look for|동|찾다
+look forward to|동|고대하다
+run out of|동|다 써 버리다
+get along with|동|~와 잘 지내다
+show up|동|나타나다
+set up|동|설치하다; 세우다
+hang out|동|어울려 놀다
+calm down|동|진정하다
+cheer up|동|기운 내다
+wake up|동|깨다
+grow up|동|자라다
+come back|동|돌아오다

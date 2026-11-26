@@ -1,0 +1,331 @@
+judge|동|판단하다
+justify|동|정당화하다
+justice|명|정의; 공정
+keen|형|예리한; 열망하는
+labor|명|노동
+landscape|명|풍경
+launch|동|시작하다; 발사하다
+legal|형|법률의
+legend|명|전설
+legislation|명|법률 제정
+liberal|형|자유주의의; 관대한
+likewise|부|마찬가지로
+limitation|명|한계
+linguistic|형|언어의
+literacy|명|읽고 쓰는 능력
+literally|부|문자 그대로
+literature|명|문학
+logical|형|논리적인
+loyal|형|충성스러운
+maintain|동|유지하다; 주장하다
+majority|명|대다수
+minority|명|소수
+manipulate|동|조작하다
+mature|형·동|성숙한; 성숙하다
+maximize|동|극대화하다
+mechanism|명|메커니즘, 구조
+medium|명|매체; 중간
+mental|형|정신의
+merit|명|장점
+method|명|방법
+migrate|동|이주하다
+military|형·명|군사의; 군대
+minimize|동|최소화하다
+misery|명|비참함
+modest|형|겸손한; 적당한
+modify|동|수정하다
+moral|형·명|도덕적인; 교훈
+motivate|동|동기를 부여하다
+motive|명|동기
+multiple|형|다수의
+mutual|형|상호의
+myth|명|신화; 근거 없는 믿음
+narrative|명|이야기, 서술
+neglect|동·명|소홀히 하다; 방치
+negotiate|동|협상하다
+nervous|형|긴장한; 신경의
+neutral|형|중립적인
+nevertheless|부|그럼에도 불구하고
+nourish|동|영양분을 주다
+novel|형·명|새로운; 소설
+nutrition|명|영양
+objective|형·명|객관적인; 목표
+subjective|형|주관적인
+obligation|명|의무
+obscure|형|모호한
+observe|동|관찰하다; 준수하다
+obstacle|명|장애물
+obtain|동|얻다
+obvious|형|명백한
+occasion|명|때, 경우; 행사
+occupy|동|차지하다
+occur|동|일어나다
+offend|동|기분 상하게 하다
+operate|동|작동하다; 수술하다
+oppose|동|반대하다
+opposite|형·명|반대의; 반대
+optimistic|형|낙관적인
+pessimistic|형|비관적인
+option|명|선택지
+ordinary|형|평범한
+organism|명|유기체
+orientation|명|방향; 성향
+origin|명|기원
+original|형|원래의; 독창적인
+outcome|명|결과
+overcome|동|극복하다
+overlook|동|간과하다; 내려다보다
+overwhelm|동|압도하다
+participate|동|참여하다
+particle|명|입자
+passion|명|열정
+passive|형|수동적인
+patient|형·명|참을성 있는; 환자
+perceive|동|인식하다
+perception|명|인식
+permanent|형|영구적인
+permit|동|허락하다
+persist|동|지속하다
+perspective|명|관점
+persuade|동|설득하다
+phenomenon|명|현상
+philosophy|명|철학
+physical|형|신체의; 물리적인
+plain|형|평범한; 분명한
+pollution|명|오염
+portray|동|묘사하다
+pose|동|제기하다; 자세를 취하다
+possess|동|소유하다
+potential|명·형|잠재력; 잠재적인
+practical|형|실용적인
+precede|동|앞서다
+precious|형|소중한
+precise|형|정확한
+predator|명|포식자
+prey|명|먹이
+predict|동|예측하다
+prejudice|명|편견
+preserve|동|보존하다
+pretend|동|~인 척하다
+prevail|동|만연하다; 이기다
+prevent|동|막다
+previous|형|이전의
+primary|형|주된; 초기의
+primitive|형|원시적인
+principle|명|원리, 원칙
+priority|명|우선순위
+privilege|명|특권
+procedure|명|절차
+proceed|동|나아가다
+productive|형|생산적인
+profound|형|심오한
+progress|명·동|진보; 나아가다
+prohibit|동|금지하다
+prominent|형|두드러진
+promote|동|촉진하다
+proportion|명|비율
+prospect|명|전망
+prosper|동|번영하다
+protest|명·동|항의; 항의하다
+provoke|동|유발하다
+psychology|명|심리학
+publish|동|출판하다
+punish|동|처벌하다
+pursue|동|추구하다
+qualify|동|자격을 얻다
+quality|명|질, 특성
+radical|형|급진적인; 근본적인
+random|형|무작위의
+rational|형|이성적인
+react|동|반응하다
+realistic|형|현실적인
+realize|동|깨닫다; 실현하다
+recall|동|기억해 내다; 회수하다
+recognize|동|인식하다
+recommend|동|추천하다
+recover|동|회복하다
+reduce|동|줄이다
+refer|동|언급하다; 참고하다
+reflect|동|반영하다; 반성하다
+reform|명·동|개혁; 개혁하다
+refuse|동|거절하다
+regard|동·명|여기다; 관심
+region|명|지역
+regulate|동|규제하다
+reinforce|동|강화하다
+reject|동|거부하다
+relate|동|관련시키다
+relationship|명|관계
+relative|형·명|상대적인; 친척
+release|동|풀어 주다; 방출하다
+relevant|형|관련 있는
+reliable|형|믿을 만한
+relieve|동|덜어 주다
+religion|명|종교
+reluctant|형|꺼리는
+rely|동|의지하다
+remark|명·동|발언; 언급하다
+remarkable|형|주목할 만한
+remedy|명|치료법; 해결책
+remind|동|상기시키다
+remote|형|외딴; 원격의
+remove|동|제거하다
+render|동|~하게 만들다
+renewable|형|재생 가능한
+replace|동|대체하다
+represent|동|나타내다; 대표하다
+reproduce|동|번식하다; 복제하다
+reputation|명|평판
+require|동|요구하다
+rescue|동·명|구조하다; 구조
+resemble|동|닮다
+reserve|동|예약하다; 남겨 두다
+resident|명|거주자
+resist|동|저항하다
+resolve|동|해결하다; 결심하다
+resource|명|자원
+respect|명·동|존경; 존경하다
+respond|동|반응하다
+restore|동|회복시키다
+restrict|동|제한하다
+retain|동|유지하다
+reveal|동|드러내다
+reverse|동·형|뒤집다; 반대의
+revolution|명|혁명
+reward|명|보상
+rigid|형|엄격한; 딱딱한
+ritual|명|의식
+rival|명|경쟁자
+role|명|역할
+rough|형|거친; 대략적인
+rural|형|시골의
+urban|형|도시의
+sacrifice|명·동|희생; 희생하다
+satisfy|동|만족시키다
+scarce|형|부족한
+scatter|동|흩뿌리다
+scheme|명|계획
+scope|명|범위
+secure|형·동|안전한; 확보하다
+seek|동|찾다, 추구하다
+segment|명|부분
+select|동|선택하다
+sensation|명|감각; 센세이션
+sensitive|형|민감한
+sequence|명|순서
+settle|동|정착하다; 해결하다
+severe|형|심각한
+shelter|명|피난처
+shift|동·명|바꾸다; 변화
+significant|형|중요한; 상당한
+signify|동|의미하다
+similarity|명|유사성
+simultaneous|형|동시의
+skeptical|형|회의적인
+sophisticated|형|세련된; 정교한
+source|명|원천
+span|명|기간; 폭
+specialize|동|전문으로 하다
+species|명|종(생물)
+specific|형|구체적인
+spontaneous|형|자발적인
+stable|형|안정된
+status|명|지위; 상태
+steady|형|꾸준한
+stimulate|동|자극하다
+strategy|명|전략
+strengthen|동|강화하다
+stress|명·동|스트레스; 강조하다
+strive|동|노력하다
+structure|명|구조
+struggle|동·명|애쓰다; 투쟁
+submit|동|제출하다; 굴복하다
+subsequent|형|그 후의
+substance|명|물질
+substitute|동·명|대체하다; 대체물
+subtle|형|미묘한
+succeed|동|성공하다; 계승하다
+sufficient|형|충분한
+suffer|동|고통받다
+suggest|동|제안하다; 암시하다
+summarize|동|요약하다
+superficial|형|피상적인
+superior|형|우월한
+supplement|명·동|보충; 보충하다
+suppose|동|가정하다
+suppress|동|억누르다
+surface|명|표면
+surgery|명|수술
+surpass|동|능가하다
+surrender|동|항복하다
+surround|동|둘러싸다
+survey|명|조사
+survive|동|살아남다
+suspect|동·명|의심하다; 용의자
+sustain|동|지속하다
+symbol|명|상징
+sympathy|명|동정; 공감
+symptom|명|증상
+tackle|동|다루다
+talent|명|재능
+technique|명|기술
+temporary|형|일시적인
+temptation|명|유혹
+tend|동|~하는 경향이 있다
+tendency|명|경향
+tension|명|긴장
+territory|명|영토
+theory|명|이론
+threat|명|위협
+threaten|동|위협하다
+thrive|동|번성하다
+tolerate|동|참다
+tradition|명|전통
+trait|명|특성
+transform|동|변형시키다
+transition|명|전환
+transmit|동|전송하다
+transparent|형|투명한
+treat|동|대하다; 치료하다
+tremendous|형|엄청난
+trigger|동·명|유발하다; 계기
+triumph|명|승리
+ultimate|형|궁극적인
+undergo|동|겪다
+underlying|형|근본적인
+undertake|동|떠맡다
+unique|형|독특한
+universal|형|보편적인
+unprecedented|형|전례 없는
+utilize|동|이용하다
+vague|형|모호한
+valid|형|타당한
+valuable|형|귀중한
+vanish|동|사라지다
+variable|형·명|변하기 쉬운; 변수
+variety|명|다양성
+vary|동|다양하다
+vast|형|방대한
+vehicle|명|차량; 수단
+verbal|형|언어의
+version|명|판, 형태
+victim|명|희생자
+violate|동|위반하다
+violence|명|폭력
+virtual|형|가상의; 사실상의
+virtue|명|미덕
+visible|형|보이는
+vision|명|시력; 비전
+vital|형|필수적인
+vivid|형|생생한
+voluntary|형|자발적인
+vulnerable|형|취약한
+wander|동|돌아다니다
+welfare|명|복지
+widespread|형|널리 퍼진
+wisdom|명|지혜
+withdraw|동|철수하다; 인출하다
+witness|동·명|목격하다; 목격자
+worship|명·동|숭배; 숭배하다
+worth|형|가치가 있는
+yield|동|산출하다; 굴복하다

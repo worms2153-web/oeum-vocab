@@ -1,0 +1,249 @@
+accommodate|동|수용하다; 편의를 제공하다
+accommodation|명|숙박 시설
+itinerary|명|여행 일정표
+destination|명|목적지
+departure|명|출발
+arrival|명|도착
+depart|동|출발하다
+board|동|탑승하다
+boarding pass|명|탑승권
+fare|명|요금(교통)
+flight|명|항공편
+luggage|명|수하물
+baggage|명|수하물
+check in|동|탑승·투숙 수속을 하다
+check out|동|퇴실하다; 대출하다
+round-trip|형|왕복의
+one-way|형|편도의
+transportation|명|교통수단
+commute|동·명|통근하다; 통근
+vehicle|명|차량
+parking lot|명|주차장
+route|명|경로, 노선
+detour|명|우회로
+construction|명|건설, 공사
+renovation|명|보수, 개조
+renovate|동|보수하다
+relocate|동|이전하다
+relocation|명|이전
+move|동|이사하다; 옮기다
+property|명|부동산; 재산
+real estate|명|부동산
+rent|명·동|집세; 임대하다
+lease|명·동|임대차 계약; 임대하다
+tenant|명|세입자
+landlord|명|집주인
+resident|명|주민
+residential|형|주거의
+utility|명|(전기·수도 등) 공공 설비
+appliance|명|가전제품
+install|동|설치하다
+installation|명|설치
+operate|동|작동하다; 운영하다
+operation|명|운영; 작동
+function|명·동|기능; 작동하다
+feature|명·동|특징; 특징으로 하다
+model|명|모델, 기종
+version|명|판, 버전
+upgrade|동·명|개선하다; 업그레이드
+replace|동|교체하다
+replacement|명|교체(품)
+defective|형|결함이 있는
+damaged|형|손상된
+broken|형|고장 난
+malfunction|명·동|오작동; 오작동하다
+technician|명|기술자
+engineer|명|기술자, 엔지니어
+specialist|명|전문가
+expert|명|전문가
+consultant|명|상담가, 컨설턴트
+representative|명|직원; 대표자
+agent|명|대리인, 직원
+vendor|명|판매 회사, 노점상
+retailer|명|소매업자
+wholesale|명·형|도매; 도매의
+manufacturer|명|제조업체
+manufacture|동|제조하다
+production|명|생산
+produce|동·명|생산하다; 농산물
+assemble|동|조립하다; 모이다
+assembly|명|조립; 집회
+factory|명|공장
+plant|명|공장; 식물
+material|명|재료, 자료
+component|명|부품, 구성 요소
+sample|명|견본
+catalog|명|목록, 카탈로그
+brochure|명|안내 책자
+pamphlet|명|소책자
+label|명|상표; 꼬리표
+merchandise|명|상품
+goods|명|상품
+item|명|물품, 항목
+stock|명·동|재고; 주식; 비축하다
+in stock|형|재고가 있는
+out of stock|형|품절된
+sold out|형|매진된
+discount|명|할인
+coupon|명|쿠폰
+voucher|명|상품권, 할인권
+membership|명|회원 자격
+subscription|명|구독
+subscribe|동|구독하다
+renew|동|갱신하다
+renewal|명|갱신
+expire|동|만료되다
+expiration|명|만료
+extend|동|연장하다
+extension|명|연장; 내선 번호
+due|형|마감인; ~ 때문인
+overdue|형|기한이 지난
+balance|명|잔액; 균형
+deposit|명·동|예금; 보증금; 예금하다
+withdraw|동|인출하다; 철회하다
+transfer|동·명|옮기다; 이체하다; 전근
+transaction|명|거래
+loan|명|대출
+credit|명|신용; 학점
+debt|명|빚
+reimburse|동|변제하다
+reimbursement|명|상환, 환급
+salary|명|급여
+wage|명|임금
+bonus|명|상여금
+benefit|명|혜택; 복리 후생
+compensation|명|보상
+pension|명|연금
+retire|동|은퇴하다
+retirement|명|은퇴
+resign|동|사임하다
+resignation|명|사직
+dismiss|동|해고하다; 묵살하다
+transfer|동|전근 가다
+vacancy|명|빈자리, 공석
+opening|명|공석; 개장
+personnel|명|인사과; 직원들
+human resources|명|인사부
+recruitment|명|채용
+evaluate|동|평가하다
+evaluation|명|평가
+assess|동|평가하다
+assessment|명|평가
+appraisal|명|평가, 감정
+achieve|동|달성하다
+achievement|명|업적
+accomplish|동|성취하다
+award|명·동|상; 수여하다
+recognize|동|인정하다; 알아보다
+recognition|명|인정
+reward|명·동|보상; 보상하다
+contribute|동|기여하다
+contribution|명|기여; 기부
+dedicate|동|바치다, 헌신하다
+dedication|명|헌신
+commitment|명|약속; 헌신
+devote|동|바치다
+collaborate|동|협력하다
+collaboration|명|협력
+cooperate|동|협력하다
+cooperation|명|협력
+partner|명|동업자, 협력사
+partnership|명|협력 관계
+merger|명|합병
+merge|동|합병하다
+acquire|동|인수하다; 얻다
+acquisition|명|인수; 습득
+negotiate|동|협상하다
+negotiation|명|협상
+deal|명|거래
+term|명|조건; 기간; 용어
+condition|명|조건; 상태
+clause|명|조항
+renew|동|갱신하다
+terminate|동|종료하다
+draft|명·동|초안; 초안을 작성하다
+revise|동|수정하다
+revision|명|수정
+edit|동|편집하다
+proofread|동|교정을 보다
+publish|동|출판하다
+publication|명|출판(물)
+article|명|기사; 물품
+editor|명|편집자
+journal|명|학술지; 일지
+press|명|언론; 인쇄
+media|명|매체
+press release|명|보도 자료
+headline|명|표제
+coverage|명|보도; 보장 범위
+broadcast|동·명|방송하다; 방송
+audience|명|청중
+spectator|명|관중
+exhibition|명|전시회
+exhibit|동·명|전시하다; 전시품
+display|동·명|전시하다; 진열
+venue|명|장소
+banquet|명|연회
+reception|명|환영회; 접수처
+receptionist|명|접수원
+host|동·명|주최하다; 진행자
+caterer|명|출장 요리 업체
+catering|명|출장 요리
+refreshments|명|다과
+cuisine|명|요리(법)
+beverage|명|음료
+appetizer|명|전채 요리
+recipe|명|요리법
+ingredient|명|재료
+dining|명|식사
+patron|명|고객, 후원자
+guest|명|손님
+attendee|명|참석자
+participant|명|참가자
+volunteer|명·동|자원봉사자; 자원하다
+donate|동|기부하다
+donation|명|기부
+charity|명|자선(단체)
+fundraiser|명|모금 행사
+sponsor|명·동|후원자; 후원하다
+invitation|명|초대(장)
+invite|동|초대하다
+admission|명|입장(료); 입학
+entry|명|입장; 출품작
+ticket|명|표
+venue|명|개최지
+capacity|명|수용력; 능력
+seating|명|좌석 배치
+agenda|명|안건, 의제
+minutes|명|회의록
+summary|명|요약
+summarize|동|요약하다
+outline|명·동|개요; 개요를 서술하다
+brief|형·동|간단한; 요약 보고하다
+overview|명|개요
+objective|명|목표
+strategy|명|전략
+priority|명|우선순위
+initiative|명|계획; 주도권
+goal|명|목표
+target|명·동|목표; 겨냥하다
+forecast|명·동|예측; 예측하다
+predict|동|예측하다
+projection|명|예상, 추정
+trend|명|추세
+demand|명·동|수요; 요구하다
+consumer|명|소비자
+purchase|명|구입(품)
+retail|명|소매
+outlet|명|할인점; 콘센트
+store|명|상점
+branch office|명|지점
+headquarter|동|본사를 두다
+global|형|세계적인
+overseas|형·부|해외의; 해외로
+domestic|형|국내의; 가정의
+regional|형|지역의
+local|형|현지의
+nationwide|형·부|전국적인; 전국에
+worldwide|형·부|세계적인; 전 세계에
+abroad|부|해외에

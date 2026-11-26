@@ -1,0 +1,325 @@
+price|명|가격
+cost|명·동|비용; (비용이) 들다
+cheap|형|싼
+expensive|형|비싼
+free|형|자유로운; 무료의
+busy|형|바쁜
+tired|형|피곤한
+hungry|형|배고픈
+thirsty|형|목마른
+sick|형|아픈
+healthy|형|건강한
+happy|형|행복한
+sad|형|슬픈
+angry|형|화난
+afraid|형|두려워하는
+excited|형|신이 난
+bored|형|지루해하는
+nervous|형|긴장한
+sorry|형|미안한; 안된
+glad|형|기쁜
+easy|형|쉬운
+difficult|형|어려운
+hard|형·부|어려운; 딱딱한; 열심히
+simple|형|간단한
+quick|형|빠른
+fast|형·부|빠른; 빨리
+slow|형|느린
+hot|형|더운; 뜨거운; 매운
+cold|형·명|추운; 차가운; 감기
+warm|형|따뜻한
+cool|형|시원한; 멋진
+dark|형|어두운
+bright|형|밝은; 똑똑한
+quiet|형|조용한
+loud|형|시끄러운
+full|형|가득 찬; 배부른
+empty|형|비어 있는
+heavy|형|무거운
+light|형·명|가벼운; 빛
+strong|형|강한
+weak|형|약한
+safe|형|안전한
+dangerous|형|위험한
+beautiful|형|아름다운
+pretty|형·부|예쁜; 꽤
+ugly|형|못생긴
+nice|형|좋은; 친절한
+kind|형|친절한
+funny|형|재미있는, 웃긴
+interesting|형|흥미로운
+boring|형|지루한
+wonderful|형|훌륭한
+terrible|형|끔찍한
+perfect|형|완벽한
+ready|형|준비된
+sure|형|확신하는
+real|형|진짜의
+true|형|사실인
+wrong|형|틀린; 잘못된
+possible|형|가능한
+special|형|특별한
+popular|형|인기 있는
+famous|형|유명한
+favorite|형|가장 좋아하는
+usual|형|평소의
+similar|형|비슷한
+clear|형|분명한; 맑은
+fine|형|좋은; 괜찮은
+wet|형|젖은
+dry|형·동|마른; 말리다
+fresh|형|신선한
+delicious|형|맛있는
+sweet|형|달콤한
+spicy|형|매운
+soft|형|부드러운
+always|부|항상
+usually|부|보통
+often|부|자주
+sometimes|부|때때로
+never|부|결코 ~않다
+already|부|이미
+still|부|아직도; 그래도
+again|부|다시
+soon|부|곧
+later|부|나중에
+today|명·부|오늘
+tomorrow|명·부|내일
+yesterday|명·부|어제
+tonight|명·부|오늘 밤
+together|부|함께
+almost|부|거의
+enough|형·부|충분한; 충분히
+maybe|부|아마
+probably|부|아마도
+really|부|정말로
+quite|부|꽤
+especially|부|특히
+finally|부|마침내
+suddenly|부|갑자기
+actually|부|실제로, 사실은
+anyway|부|어쨌든
+instead|부|대신에
+however|부|그러나
+though|부·접|그래도; ~이지만
+since|전·접|~이래로; ~ 때문에
+until|전·접|~까지
+during|전|~ 동안
+without|전|~ 없이
+between|전|~ 사이에
+among|전|~ 사이에(셋 이상)
+behind|전|~ 뒤에
+across|전|~을 가로질러; 건너편에
+through|전|~을 통해
+toward|전|~ 쪽으로
+because|접|~ 때문에
+although|접|비록 ~이지만
+unless|접|~하지 않으면
+whether|접|~인지 아닌지
+age|명|나이; 시대
+birthday|명|생일
+party|명|파티; 정당
+holiday|명|휴일, 휴가
+vacation|명|방학, 휴가
+weekend|명|주말
+trip|명|여행
+plan|명|계획
+gift|명|선물; 재능
+letter|명|편지; 글자
+message|명|메시지
+news|명|소식, 뉴스
+paper|명|종이; 신문
+class|명|수업; 반
+lesson|명|수업; 교훈
+test|명·동|시험; 시험하다
+homework|명|숙제
+teacher|명|선생님
+student|명|학생
+subject|명|과목; 주제
+language|명|언어
+dream|명·동|꿈; 꿈꾸다
+memory|명|기억; 추억
+habit|명|습관
+health|명|건강
+exercise|명·동|운동; 운동하다
+pain|명|고통, 통증
+cold|명|감기
+fever|명|열
+headache|명|두통
+accident|명|사고
+mistake|명|실수
+trouble|명|곤란, 문제
+chance|명|기회; 가능성
+choice|명|선택
+advice|명|충고, 조언
+example|명|예, 보기
+information|명|정보
+experience|명·동|경험; 경험하다
+fun|명·형|재미; 재미있는
+voice|명|목소리
+noise|명|소음
+sound|명·동|소리; ~처럼 들리다
+color|명|색
+size|명|크기
+shape|명|모양
+piece|명|조각
+pair|명|한 쌍
+half|명|절반
+corner|명|모퉁이
+center|명|중심
+middle|명|가운데
+top|명|꼭대기
+bottom|명|바닥, 아래
+front|명|앞
+back|명·부|뒤; 등; 뒤로
+neighbor|명|이웃
+parent|명|부모
+brother|명|형제
+sister|명|자매
+son|명|아들
+daughter|명|딸
+husband|명|남편
+wife|명|아내
+baby|명|아기
+guest|명|손님
+stranger|명|낯선 사람
+boss|명|상사
+customer|명|고객
+police|명|경찰
+hair|명|머리카락
+tooth|명|이, 치아
+nose|명|코
+mouth|명|입
+ear|명|귀
+arm|명|팔
+leg|명|다리
+foot|명|발
+finger|명|손가락
+skin|명|피부
+key|명·형|열쇠; 핵심적인
+box|명|상자
+bottle|명|병
+cup|명|컵
+glass|명|유리; 유리잔
+plate|명|접시
+knife|명|칼
+umbrella|명|우산
+wallet|명|지갑
+watch|명|손목시계
+mirror|명|거울
+towel|명|수건
+soap|명|비누
+trash|명|쓰레기
+garden|명|정원
+park|명·동|공원; 주차하다
+library|명|도서관
+museum|명|박물관
+church|명|교회
+village|명|마을
+town|명|소도시
+building|명|건물
+bridge|명|다리(건축물)
+island|명|섬
+beach|명|해변
+forest|명|숲
+lake|명|호수
+field|명|들판; 분야
+ground|명|땅, 바닥
+air|명|공기
+fire|명|불; 화재
+ice|명|얼음
+season|명|계절
+spring|명|봄; 샘; 용수철
+summer|명|여름
+autumn|명|가을
+winter|명|겨울
+north|명|북쪽
+south|명|남쪽
+east|명|동쪽
+west|명|서쪽
+left|형·명|왼쪽의; 왼쪽
+straight|형·부|곧은; 똑바로
+far|형·부|먼; 멀리
+near|형·전|가까운; ~ 가까이
+inside|부·전|안에
+outside|부·전|밖에
+upstairs|부|위층에
+downstairs|부|아래층에
+abroad|부|해외에
+anywhere|부|어디든
+everywhere|부|모든 곳에
+somewhere|부|어딘가에
+someone|대|누군가
+everyone|대|모든 사람
+nothing|대|아무것도 ~않다
+something|대|어떤 것
+everything|대|모든 것
+hate|동|싫어하다
+love|동·명|사랑하다; 사랑
+like|동·전|좋아하다; ~처럼
+need|동·명|필요하다; 필요
+mean|동|의미하다
+seem|동|~처럼 보이다
+become|동|~이 되다
+keep|동|유지하다; 계속 ~하다
+let|동|~하게 하다
+begin|동|시작하다
+finish|동|끝내다
+allow|동|허락하다
+add|동|더하다
+offer|동·명|제안하다; 제공하다; 제안
+appear|동|나타나다
+disappear|동|사라지다
+die|동|죽다
+expect|동|기대하다; 예상하다
+imagine|동|상상하다
+wonder|동|궁금해하다
+guess|동|추측하다
+notice|동·명|알아차리다; 공지
+touch|동·명|만지다; 접촉
+smell|동·명|냄새 맡다; 냄새
+taste|동·명|맛보다; 맛
+hurt|동|다치게 하다; 아프다
+fight|동·명|싸우다; 싸움
+argue|동|말다툼하다; 주장하다
+kiss|동·명|입 맞추다; 입맞춤
+hug|동·명|껴안다; 포옹
+marry|동|결혼하다
+date|명·동|날짜; 데이트(하다)
+belong|동|~에 속하다
+own|동|소유하다
+lie|동·명|눕다; 거짓말하다; 거짓말
+cover|동|덮다
+hide|동|숨기다; 숨다
+mix|동|섞다
+boil|동|끓이다
+fry|동|튀기다
+pour|동|붓다
+fold|동|접다
+tie|동·명|묶다; 넥타이
+hang|동|걸다; 매달다
+shake|동|흔들다
+knock|동|두드리다
+ring|동·명|울리다; 반지
+cross|동|건너다
+pick|동|고르다; 줍다
+count|동|세다
+measure|동|재다
+win|동|이기다
+fail|동|실패하다
+succeed|동|성공하다
+improve|동|향상시키다
+compare|동|비교하다
+describe|동|묘사하다
+discuss|동|논의하다
+introduce|동|소개하다
+mention|동|언급하다
+complain|동|불평하다
+apologize|동|사과하다
+thank|동|감사하다
+promise|동·명|약속하다; 약속
+relax|동|긴장을 풀다, 쉬다
+exercise|동|운동하다
+shower|명·동|샤워; 샤워하다
+brush|동·명|솔질하다; 붓
+dress|명·동|원피스; 옷을 입다
