@@ -159,11 +159,11 @@ function renderHome() {
     : peak.n ? `이번 주는 ${peak.label === '내일' ? '내일' : peak.label + '요일'}이 ${peak.n}개로 가장 많아요.` : '앞으로 6일 동안 복습할 단어가 없어요.';
 
   // 자주 틀리는 단어
-  const hard = Object.entries(S.p).filter(([, s]) => s.l > 0).sort((a, b) => b[1].l - a[1].l || a[1].b - b[1].b).slice(0, 5);
+  const hard = Object.entries(S.p).filter(([, s]) => s.l > 0).sort((a, b) => b[1].l - a[1].l || a[1].b - b[1].b).slice(0, 3);
 
   const q = S.quiz;
   view.innerHTML = `
-  <div class="page">
+  <div class="page home">
     <section class="greet" aria-labelledby="h-greet">
       <h1 id="h-greet">${headline}</h1>
       <p class="subline">${dateLine(t)}${st ? ` · ${st}일째 이어서 공부 중` : ''}${studiedToday ? ` · 오늘 ${studiedToday}번 답함` : ''}</p>
@@ -176,15 +176,15 @@ function renderHome() {
       <div class="tile"><span class="tile-label">외운 단어</span><span class="tile-value">${fmt(mastered)}<small>개</small></span><span class="tile-cap">학습 중 ${fmt(learning)}개</span></div>
       <div class="tile"><span class="tile-label">연속 공부</span><span class="tile-value">${st}<small>일</small></span><span class="tile-cap">${studiedToday ? '오늘도 했어요' : st ? '오늘 하면 이어져요' : '오늘부터 시작'}</span></div>
 
-      <section class="panel span-full span-9" aria-labelledby="h-fc">
+      <section class="panel fc-panel span-full span-9" aria-labelledby="h-fc">
         <div class="panel-head"><h2 id="h-fc">앞으로 7일 복습</h2><span class="muted num" style="font-size:14px">${fmt(Object.keys(S.p).length)}개 공부함</span></div>
         <div class="forecast ${Object.keys(S.p).length ? '' : 'empty'}" role="img" aria-label="${fc.map(f => `${f.label} ${f.n}개`).join(', ')}">
-          ${fc.map((f, i) => `<div class="fc-col ${i === 0 ? 'today' : ''}"><span class="fc-n">${f.n}</span><div class="fc-bar grow-y" style="height:${Math.max(2, (f.n / max) * 120)}px"></div><span class="fc-day">${f.label}</span></div>`).join('')}
+          ${fc.map((f, i) => `<div class="fc-col ${i === 0 ? 'today' : ''}"><span class="fc-n">${f.n}</span><div class="fc-track"><div class="fc-bar grow-y" style="height:${Math.max(2, (f.n / max) * 100)}%"></div></div><span class="fc-day">${f.label}</span></div>`).join('')}
         </div>
         <p class="fc-note">${fcNote}</p>
       </section>
 
-      <section class="panel quiz-mini span-full span-3" aria-labelledby="h-qm">
+      <section class="panel quiz-mini desk-only span-full span-3" aria-labelledby="h-qm">
         <div class="panel-head" style="margin-bottom:0"><h2 id="h-qm">퀴즈</h2></div>
         ${q ? `<div><div class="big">${q.score}<small class="muted" style="font-size:16px"> / ${q.total}</small></div><p class="muted" style="font-size:14px;margin-top:4px">${q.day === t ? '오늘' : dateLine(q.day)} ${q.mode === 'type' ? '영어 쓰기' : '뜻 고르기'}</p></div>`
              : `<p class="muted" style="font-size:15px">공부한 단어로 10문제를 풀어 봐요. 틀린 단어는 오늘 복습에 들어가요.</p>`}
@@ -200,7 +200,7 @@ function renderHome() {
             const l = keys.filter(k => status(k) === 'learning').length;
             const on = S.settings.decks.includes(d);
             return `<a class="deck-row ${on ? '' : 'off'}" href="#list/${d}">
-              <div><strong>${DECKS[d].full}</strong><div class="meta">${fmt(keys.length)}개 · 학습 중 ${fmt(l)} · 외움 ${fmt(m)}${on ? '' : ' · 쉬는 중'}</div></div>
+              <div><strong>${DECKS[d].full}</strong><div class="meta">외움 ${fmt(m)} · 학습 ${fmt(l)}${on ? '' : ' · 쉬는 중'}</div></div>
               <span class="pct">${Math.round((m / keys.length) * 100)}%</span>
               <div class="bar" aria-hidden="true"><i style="width:${(m / keys.length) * 100}%"></i><i class="learning" style="width:${(l / keys.length) * 100}%"></i></div>
             </a>`;
@@ -208,7 +208,7 @@ function renderHome() {
         </div>
       </section>
 
-      <section class="panel span-full span-6" aria-labelledby="h-hard">
+      <section class="panel desk-only span-full span-6" aria-labelledby="h-hard">
         <div class="panel-head"><h2 id="h-hard">자주 틀리는 단어</h2>${hard.length ? '<a href="#list/hard">모두 보기</a>' : ''}</div>
         ${hard.length ? `<div class="hard-list">${hard.map(([k, s]) => { const e = entryFor(k); return `<div class="hard-row"><span class="w">${esc(e.w)}</span><span class="m">${esc(e.m)}</span><span class="l">${s.l}번 틀림</span></div>`; }).join('')}</div>`
                       : `<p class="empty-note">아직 틀린 단어가 없어요. '몰라요'를 누르거나 퀴즈에서 틀린 단어가 여기 모여요.</p>`}
@@ -565,6 +565,7 @@ function route() {
   if (r !== 'study' && session && !session.queue.length) session = null;
   document.querySelectorAll('.tab').forEach(t => t.toggleAttribute('aria-current', false));
   document.querySelectorAll(`.tab[data-route="${r}"]`).forEach(t => t.setAttribute('aria-current', 'page'));
+  document.body.dataset.route = r;
   if (r === 'home') session = session && session.queue.length ? session : null;
   ROUTES[r](param);
   window.scrollTo(0, 0);

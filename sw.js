@@ -1,5 +1,5 @@
 // 외움 — 인터넷이 없어도 열리게 앱 파일을 저장해 둔다
-const VERSION = 'oeum-v1';
+const VERSION = 'oeum-v2';
 const SHELL = ['./', './index.html', './app.css', './app.js', './words.js', './manifest.webmanifest', './icon.svg', './icon-192.png', './icon-512.png', './icon-180.png'];
 const FONT_HOSTS = ['fonts.googleapis.com', 'fonts.gstatic.com', 'cdn.jsdelivr.net'];
 
